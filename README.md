@@ -6,6 +6,14 @@ Versão arquivada e citável: [DOI 10.6084/m9.figshare.34715211](https://doi.org
 
 Estima a cor final de uma lente de contato dental ou laminado cerâmico a partir da cor do preparo, do cimento e da espessura e translucidez da cerâmica, e compara com a cor desejada pelo ΔE00.
 
+## Documentação técnica e citação / Technical documentation and citation
+
+- **Página oficial / Official project page:** [Acessar / Open](https://www.lentedecontatodental.poa.br/simulador-cor-camadas/)
+- **Preprint técnico / Technical preprint (Zenodo):** [DOI 10.5281/zenodo.25636738](https://doi.org/10.5281/zenodo.25636738)
+- **Software arquivado / Archived software (Figshare):** [DOI 10.6084/m9.figshare.34715211](https://doi.org/10.6084/m9.figshare.34715211)
+
+Use o DOI do software para citar o programa e o DOI do preprint para citar seu texto descritivo. O preprint está em acesso aberto (CC BY 4.0), não foi revisado por pares e não demonstra validação clínica.
+
 ## Arquivos
 
 - `simulador-cor-camadas.html`: app de um arquivo só. Abra no navegador (computador ou celular). Nada é enviado a servidor.
