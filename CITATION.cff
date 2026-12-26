@@ -7,6 +7,7 @@ date-released: 2026-10-20
 doi: 10.6084/m9.figshare.34715211
 license: MIT
 repository-code: "https://github.com/mborille/simulador-cor-camadas"
+url: "https://www.lentedecontatodental.poa.br/simulador-cor-camadas/"
 authors:
   - family-names: Borille
     given-names: Marcelo Barboza
@@ -34,3 +35,17 @@ references:
     start: S1
     end: S9
     doi: 10.1111/jerd.12149
+  - type: article
+    status: preprint
+    title: "A three-band Kubelka–Munk educational simulator of ceramic veneer, cement and substrate color"
+    authors:
+      - family-names: Borille
+        given-names: Marcelo Barboza
+        orcid: "https://orcid.org/0009-0000-5422-207X"
+    year: 2026
+    doi: 10.5281/zenodo.25636738
+    url: "https://doi.org/10.5281/zenodo.25636738"
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    notes: "Technical preprint describing this software; not peer reviewed."
