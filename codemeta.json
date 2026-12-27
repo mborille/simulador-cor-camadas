@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "Simulador de Cor por Camadas: cor final de lente de contato dental e laminado a partir do preparo, do cimento e da cerâmica",
+  "identifier": "https://doi.org/10.6084/m9.figshare.34715211",
+  "description": "Estima a cor final de uma lente de contato dental ou laminado cerâmico a partir da cor do preparo, do cimento e da espessura e translucidez da cerâmica, usando o modelo de Kubelka e Munk em três bandas, e compara com a cor desejada pelo CIEDE2000. Aplicativo HTML independente com modo de calibração. Ferramenta de estudo, não validada contra espectrofotômetro.",
+  "codeRepository": "https://github.com/mborille/simulador-cor-camadas",
+  "url": "https://www.lentedecontatodental.poa.br/simulador-cor-camadas/",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0000-5422-207X",
+      "givenName": "Marcelo Barboza",
+      "familyName": "Borille"
+    }
+  ],
+  "datePublished": "2026-10-20",
+  "version": "0.1.0",
+  "programmingLanguage": [
+    "JavaScript"
+  ],
+  "runtimePlatform": "Web browser",
+  "keywords": [
+    "odontologia",
+    "cor dental",
+    "lentes de contato dentais",
+    "laminados cerâmicos",
+    "translucidez",
+    "Kubelka-Munk",
+    "CIEDE2000",
+    "open source software"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25636738",
+    "identifier": "https://doi.org/10.5281/zenodo.25636738",
+    "name": "A three-band Kubelka–Munk educational simulator of ceramic veneer, cement and substrate color",
+    "url": "https://doi.org/10.5281/zenodo.25636738",
+    "description": "Technical preprint describing this software; not peer reviewed.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://orcid.org/0009-0000-5422-207X",
+        "givenName": "Marcelo Barboza",
+        "familyName": "Borille"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "relatedLink": [
+    "https://www.lentedecontatodental.poa.br/simulador-cor-camadas/"
+  ]
+}
